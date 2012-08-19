@@ -8,15 +8,18 @@ Post 1.0 Objectives:
     * Erasing packages.
     * Software channel auto-syncing.
 
+Post 1.5 Objectives:
+
+    * Local installations.
+    * Package groups.
+    * Architecture detection.
+
 Post 2.0 Objectives:
 
     * Multiple software channel support.
-    * Local installations.
     * Package pinning.
     * Downgrading.
-    * Package groups.
     * Threading.
-    * Architecture detection.
     * Delta support.
 
 Post 3.0 Objectives:
