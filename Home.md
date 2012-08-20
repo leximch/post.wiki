@@ -13,18 +13,17 @@ Post 1.5 Objectives:
     * Local installations.
     * Package groups.
     * Architecture detection.
+    * Sha256sum checking.
 
 Post 2.0 Objectives:
 
     * Multiple software channel support.
     * Package pinning.
     * Downgrading.
-    * Threading.
-    * Delta support.
 
 Post 3.0 Objectives:
 
+    * Delta support.
     * Package signing.
-    * Md5sum checking.
     * Graphical Interface(Qt).
     * Local repository support.
