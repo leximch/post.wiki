@@ -18,12 +18,12 @@ Post 1.5 Objectives:
 Post 2.0 Objectives:
 
     * Multiple software channel support.
-    * Package pinning.
-    * Downgrading.
+    * Local repository support.
+    * Separate command to work with the database.
 
 Post 3.0 Objectives:
 
     * Delta support.
     * Package signing.
     * Graphical Interface(Qt).
-    * Local repository support.
+    
