@@ -20,6 +20,7 @@ Post 2.0 Objectives:
     * Multiple software channel support.
     * Local repository support.
     * Separate command to work with the database.
+    * Ability to change the root for installation.
 
 Post 3.0 Objectives:
 
