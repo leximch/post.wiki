@@ -22,6 +22,12 @@ Post 2.0 Objectives:
     * Separate command to work with the database.
     * Ability to change the root for installation.
 
+Post 2.5 Objectives:
+
+    * Plugin system.
+    * Integrated build system.
+    * Automated source building.
+
 Post 3.0 Objectives:
 
     * Delta support.
