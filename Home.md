@@ -1,7 +1,6 @@
 ## Package Specifications
 
 ### Spec
-<code>---
 maintainer: Thomas Chace <ithomashc@gmail.com>
 name: zile
 version: 2.3.9
@@ -16,7 +15,7 @@ source:
 build-dependencies:
 - gcc
 - make
-- ncurses</code>
+- ncurses
 
 ### Build file
 `require("fileutils")
