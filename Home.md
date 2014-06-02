@@ -1,6 +1,6 @@
 ## Package Specifications
 
-# Spec
+### Spec
 ``
 ---
 maintainer: Thomas Chace <ithomashc@gmail.com>
@@ -20,7 +20,7 @@ build-dependencies:
 - ncurses
 ``
 
-# Build file
+### Build file
 ``
 require("fileutils")
 require("yaml")
