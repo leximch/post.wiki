@@ -1,8 +1,7 @@
 ## Package Specifications
 
 ### Spec
-``
----
+``---
 maintainer: Thomas Chace <ithomashc@gmail.com>
 name: zile
 version: 2.3.9
@@ -17,12 +16,10 @@ source:
 build-dependencies:
 - gcc
 - make
-- ncurses
-``
+- ncurses``
 
 ### Build file
-``
-require("fileutils")
+``require("fileutils")
 require("yaml")
 
 file = open("../packageData", 'r')
@@ -33,8 +30,7 @@ FileUtils.cd("#{spec['name']}-#{spec['version']}")
 system("./configure --prefix=/usr")
 system("make")
 FileUtils.cd("src")
-system("make DESTDIR=../../data/ install")
-``
+system("make DESTDIR=../../data/ install")``
 
 ## Release Schedule
 Post 1.0 Objectives:
