@@ -1,7 +1,7 @@
 ## Package Specifications
 
 ### Spec
-    maintainer: Thomas Chace <ithomashc@gmail.com>
+    maintainer: Thomas Chace <tchacex@gmail.com>
     name: zile
     version: 2.3.9
     license: GPL
@@ -18,18 +18,18 @@
     - ncurses
 
 ### Build file
-`require("fileutils")
-require("yaml")
+    require("fileutils")
+    require("yaml")
 
-file = open("../packageData", 'r')
-spec = YAML::load(file)
+    file = open("../packageData", 'r')
+    spec = YAML::load(file)
 
-system("tar xf #{spec['name']}-#{spec['version']}.tar.gz")
-FileUtils.cd("#{spec['name']}-#{spec['version']}")
-system("./configure --prefix=/usr")
-system("make")
-FileUtils.cd("src")
-system("make DESTDIR=../../data/ install")`
+    system("tar xf #{spec['name']}-#{spec['version']}.tar.gz")
+    FileUtils.cd("#{spec['name']}-#{spec['version']}")
+    system("./configure --prefix=/usr")
+    system("make")
+    FileUtils.cd("src")
+    system("make DESTDIR=../../data/ install")`
 
 ## Release Schedule
 Post 1.0 Objectives:
