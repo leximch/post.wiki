@@ -1,3 +1,7 @@
+
+
+
+## Release Schedule
 Post 1.0 Objectives:
 
     * Single software channel support.
@@ -30,7 +34,12 @@ Post 2.5 Objectives:
 
 Post 3.0 Objectives:
 
+    * Expanded and improved build system.
+    * Switch to an SQLite database for repositories.
+
+Post 4.0 Objectives:
+
     * Delta support.
     * Package signing.
-    * Graphical Interface(Qt).
+    * Graphical Interface.
     
