@@ -1,7 +1,7 @@
 ## Package Specifications
 
 ### Spec
-    maintainer: Thomas Chace <tchacex@gmail.com>
+    maintainer: Alexandra Chace <achace@student.gsu.edu>
     name: zile
     version: 2.3.9
     license: GPL
