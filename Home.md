@@ -1,6 +1,6 @@
 ## Package Specifications
 
-### Spec
+### packageDate
     maintainer: Alexandra Chace <achace@student.gsu.edu>
     name: zile
     version: 2.3.9
@@ -17,7 +17,7 @@
     - make
     - ncurses
 
-### Build file
+### build
     require("fileutils")
     require("yaml")
 
