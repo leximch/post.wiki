@@ -1,6 +1,6 @@
 ## Package Specifications
 
-### packageDate
+### packageData
     maintainer: Alexandra Chace <achace@student.gsu.edu>
     name: zile
     version: 2.3.9
